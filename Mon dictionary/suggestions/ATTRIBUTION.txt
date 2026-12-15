@@ -1,0 +1,13 @@
+Korean word list: derived from Korean Basic Dictionary (한국어기초사전), National Institute of Korean Language (국립국어원), via archived spellcheck-ko snapshot.
+Upstream: https://krdict.korean.go.kr/
+Snapshot: https://github.com/spellcheck-ko/korean-dict-nikl-krdict/tree/e7249562dca526461a347eb2cc5a2e67a17c4488
+Policy: https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo
+License: CC BY-SA 2.0 KR — https://creativecommons.org/licenses/by-sa/2.0/kr/
+
+Japanese word list: derived from JMdict, copyright James William Breen and the Electronic Dictionary Research and Development Group (EDRDG), via scriptin/jmdict-simplified release 3.6.2+20261208010459.
+Intermediate source: https://github.com/scriptin/jmdict-simplified/releases/tag/3.6.2+20261208010459
+Project documentation: https://www.edrdg.org/dokuwiki/doku.php?id=wiki_index.php_jmdict-edict_dictionary_project
+License statement: https://www.edrdg.org/edrdg/licence.html
+License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: escaped one unescaped less-than sign in a French translation attribute in a temporary in-memory XML copy; extracted only Korean Lemma writtenForm and Japanese kanji/kana text fields from JMdict-simplified; NFC normalization, script/length filtering, deduplication, JSON conversion. No translations, definitions, audio, examples or other multimedia included in generated word lists. Original source downloads retained locally for reproducibility; do not redistribute the raw Korean archive without separately reviewing any additional content restrictions. The two derived lists retain their respective source licenses. Keep attribution, source and license links with redistribution, including an accessible About/Sources screen for the Japanese data. No endorsement implied.
