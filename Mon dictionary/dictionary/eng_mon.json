@@ -223990,5 +223990,17 @@
     "pali": "",
     "mon_audio": "",
     "mon_audio_url": ""
+  },
+  {
+    "ID": "EM018667",
+    "english": "Submission",
+    "mon": "ပွမပတိုန်ထ္ၜး",
+    "part_of_speech": "Noun",
+    "definition": "",
+    "myanmar_meaning": "တင်ပြခြင်း",
+    "thai_meaning": "การส่งผลงาน",
+    "pali": "",
+    "mon_audio": "EM018667.mp3",
+    "mon_audio_url": ""
   }
 ]
